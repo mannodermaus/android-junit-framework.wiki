@@ -22,3 +22,5 @@ dependencies {
   testCompileOnly junit5.unitTestsRuntime()
 }
 ```
+
+Starting with version `1.0.32` of the plugin, this dependency is deprecated. Please update to Android Studio 3.1 or later, and remove this extra dependency.
