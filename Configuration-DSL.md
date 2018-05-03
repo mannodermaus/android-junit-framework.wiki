@@ -47,23 +47,23 @@ android.testOptions {
 
     // Discovery filter (e.g. only match certain patterns & use certain engines)
     filters {
-    	includeClassNamePatterns "..."
-    	excludeClassNamePatterns "..."
+      includeClassNamePatterns "..."
+      excludeClassNamePatterns "..."
 
-    	packages {
-    	  include "..."
-    	  exclude "..."
-    	}
+      packages {
+        include "..."
+    	exclude "..."
+      }
 
-    	tags {
-    	  include "..."
-    	  exclude "..."
-    	}
+      tags {
+        include "..."
+        exclude "..."
+      }
 
-    	engines {
-    	  include "..."
-    	  exclude "..."
-    	}
+      engines {
+        include "..."
+        exclude "..."
+      }
     }
 
     // Options related to running unit tests with JUnit 5.
