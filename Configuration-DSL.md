@@ -1,5 +1,5 @@
 The plugin extends your module's `android.testOptions` with more options, wrapped in a container called `junitPlatform`.
-This is an overview of the available properties you can configure inside this container, alongside their default values:
+This is an overview of the available properties you can configure inside this container:
 
 ```groovy
 android.testOptions {
@@ -7,17 +7,79 @@ android.testOptions {
   // all configurable parameters related to JUnit 5 can be found here
   junitPlatform {
     // The JUnit Jupiter dependency version to use
-    jupiterVersion "5.0.3"
+    jupiterVersion "..."
 
     // The JUnit Vintage Engine dependency version to use
-    vintageVersion "4.12.2"
+    vintageVersion "..."
+
+    // Directory containing test reports (with sub-directories for variants, if necessary)
+    reportsDir "..."
+
+    // java.util.logging.LogManager value during execution
+    logManager "..."
+
+    // Enable or disable Gradle "test" task
+    enableStandardTestTask false
+
+    // Logging mode for test execution plan (one of "none", "summary", "flat", "tree", "verbose")
+    details "..."
+
+    // Add a configuration parameter (https://junit.org/junit5/docs/current/user-guide/#running-tests-config-params)
+    configurationParameter "key", "value"
+
+    // Discovery selector (i.e. only select a sub-set of tests by default)
+    selectors {
+      uri "..."
+      uris "..."
+      file "..."
+      files "..."
+      directory "..."
+      directories "..."
+      aPackage "..."
+      packages "..."
+      aClass "..."
+      classes "..."
+      method "..."
+      methods "..."
+      resource "..."
+      resources "..."
+    }
+
+    // Discovery filter (e.g. only match certain patterns & use certain engines)
+    filters {
+    	includeClassNamePatterns "..."
+    	excludeClassNamePatterns "..."
+
+    	packages {
+    	  include "..."
+    	  exclude "..."
+    	}
+
+    	tags {
+    	  include "..."
+    	  exclude "..."
+    	}
+
+    	engines {
+    	  include "..."
+    	  exclude "..."
+    	}
+    }
 
     // Options related to running unit tests with JUnit 5.
-    unitTests.all { test ->
+    unitTests {
+      // Whether unmocked methods from the Android SDK should throw an Exception, or return default values (e.g. null, zero)
+      returnDefaultValues = false
+
+      // Allow access to Android resources, assets and manifests
+      includeAndroidResources = false
+
       // Configure custom jvmArgs, system properties and environment variables
-      jvmArgs "--my-argument"
-      systemProperty "my.system.property", "true"
-      environment "MY_ENVIRONMENT", "development"
+	  all { test ->
+        jvmArgs "--my-argument"
+        systemProperty "my.system.property", "true"
+        environment "MY_ENVIRONMENT", "development"
+      }
     }
 
     // Options related to running instrumented tests with JUnit 5.
