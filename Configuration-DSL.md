@@ -1,5 +1,3 @@
-## Configuration
-
 The plugin extends your module's `android.testOptions` with more options, wrapped in a container called `junitPlatform`.
 This is an overview of the available properties you can configure inside this container, alongside their default values:
 
