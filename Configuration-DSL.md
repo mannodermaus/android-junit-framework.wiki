@@ -75,7 +75,7 @@ android.testOptions {
       includeAndroidResources = false
 
       // Configure custom jvmArgs, system properties and environment variables
-	  all { test ->
+      all { test ->
         jvmArgs "--my-argument"
         systemProperty "my.system.property", "true"
         environment "MY_ENVIRONMENT", "development"
