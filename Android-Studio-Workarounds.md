@@ -1,5 +1,3 @@
-## Android Studio Workarounds
-
 All versions up to **Android Studio 3.1 Canary 6** are built
 on a version of IntelliJ IDEA that depends on outdated JUnit 5 APIs.
 Therefore, your tests will fail with an Exception similar to the following when you try to
