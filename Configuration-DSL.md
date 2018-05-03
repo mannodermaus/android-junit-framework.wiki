@@ -6,6 +6,9 @@ android.testOptions {
   // Configuration closure added by the plugin;
   // all configurable parameters related to JUnit 5 can be found here
   junitPlatform {
+    // The JUnit Platform dependency version to use
+    platformVersion "..."
+
     // The JUnit Jupiter dependency version to use
     jupiterVersion "..."
 
