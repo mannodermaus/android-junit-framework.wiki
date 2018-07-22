@@ -1,1 +1,13 @@
+## Guides
+
+[Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started)
+[Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL)
+[Instrumentation Tests and You](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-and-You)
+
+***
+
+[Migrating from 1.0.x](https://github.com/mannodermaus/android-junit5/wiki/Migrating-from-1.0.x)
+
 ## Archive
+
+[Configuration DSL (1.0.32)](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-(1.0.32))
