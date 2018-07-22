@@ -1,1 +1,1 @@
-Everything related to previous versions of the plugin, archived here for reference.
+## Archive
