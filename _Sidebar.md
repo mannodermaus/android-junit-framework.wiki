@@ -10,4 +10,5 @@
 
 ## Archive
 
+* [Android Studio 3.0 Workarounds](https://github.com/mannodermaus/android-junit5/wiki/Android-Studio-Workarounds)
 * [Configuration DSL (1.0.32)](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-(1.0.32))
