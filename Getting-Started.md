@@ -48,4 +48,4 @@ dependencies {
 }
 ```
 
-Now, you're ready to write JUnit 5!
+Now you're ready to write JUnit 5!
