@@ -70,6 +70,7 @@ junitPlatformTestRelease
 ```groovy
 testDebugUnitTest
 testReleaseUnitTest
+// ...
 ```
 
 ### Review configuration
@@ -83,18 +84,25 @@ android.testOptions {
   junitPlatform {
     // Removed; specify explicitly through a dependency
     platformVersion "..."
+
     // Removed; specify explicitly through a dependency
     jupiterVersion "..."
+    
     // Removed; specify explicitly through a dependency
     vintageVersion "..."
+    
     // Removed; reports are located at the default location provided by the Android Gradle Plugin
     reportsDir "..."
+    
     // Removed; shouldn't have had a big impact on Android users anyway
     logManager "..."
+    
     // Removed; the tasks now run inside the standard test task
     enableStandardTestTask false
+    
     // Removed; the tests now hook into the build system natively
     details "..."
+    
     // Removed entirely; specify filters instead
     selectors {
       uri "..."
@@ -112,6 +120,7 @@ android.testOptions {
       resource "..."
       resources "..."
     }
+    
     // Removed entirely; specify on android.testOptions instead
     unitTests {
       returnDefaultValues = false
@@ -134,6 +143,7 @@ android.testOptions {
     filters {
       // Changed; now called "includePattern" / "includePatterns"
       includeClassNamePatterns "..."
+      
       // Changed; now called "excludePattern" / "excludePatterns"
       excludeClassNamePatterns "..."
 
@@ -166,11 +176,30 @@ android.testOptions {
   junitPlatform {
     // OK; still works the same way
     configurationParameter "key", "value"
-
+    
     // Unchanged, but deprecated; these values don't have any effect anymore
     instrumentationTests {
       enabled true
       version "0.2.2"
+    }
+    
+    // OK; still works the same way
+    jacocoOptions {
+      excludedClasses += []
+      taskGenerationEnabled = true
+      onlyGenerateTasksForVariants "debug", "release"
+      xml {
+        enabled true
+        destination project.file()
+      }
+      html {
+        enabled true
+        destination project.file()
+      }
+      csv {
+        enabled true
+        destination project.file()
+      }
     }
   }
 }
