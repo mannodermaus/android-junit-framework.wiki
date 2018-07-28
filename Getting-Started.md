@@ -49,7 +49,7 @@ dependencies {
 }
 ```
 
-### Step 4 (optional): Configure Java 8
+### Step 4: Configure Java 8
 
 To leverage all the fancy features provided by JUnit 5, it might be necessary to manually configure your project for Java 8. To achieve this, you add the following to your module's `build.gradle`:
 
