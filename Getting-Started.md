@@ -6,6 +6,7 @@ Using this plugin comes with a few requirements. Before you start, make sure to 
 
 * Use Android Gradle Plugin `3.2.0-alpha18` or higher
 * Use Gradle `4.7` or higher
+* Use Java 8
 
 ### Step 1: Download plugin
 
@@ -45,6 +46,26 @@ dependencies {
   // (Optional) If you also have JUnit 4-based tests
   testImplementation "junit:junit:4.12"
   testImplementation "org.junit.vintage:junit-vintage-engine:5.2.0"
+}
+```
+
+### Step 4 (optional): Configure Java 8
+
+To leverage all the fancy features provided by JUnit 5, it might be necessary to manually configure your project for Java 8. To achieve this, you add the following to your module's `build.gradle`:
+
+```groovy
+// For Java
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+
+// For Kotlin
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).matching { it.name.contains("UnitTest") }.all {
+  sourceCompatibility = JavaVersion.VERSION_1_8
+  targetCompatibility = JavaVersion.VERSION_1_8
+
+  kotlinOptions {
+    jvmTarget = JavaVersion.VERSION_1_8
+  }
 }
 ```
 
