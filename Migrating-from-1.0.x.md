@@ -150,7 +150,7 @@ android.testOptions {
       // Removed; specify with "includePattern" / "excludePattern" instead
       packages {
         include "..."
-    	  exclude "..."
+    	exclude "..."
       }
 
       // Changed; now called "includeTags" / "excludeTags" inside the filters block
