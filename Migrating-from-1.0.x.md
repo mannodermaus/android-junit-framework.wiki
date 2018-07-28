@@ -55,7 +55,7 @@ dependencies {
 
 ### Review tasks
 
-With the release of Gradle 4.6, it's possible to use the native `Test` tasks in conjunction with the JUnit Platform. Because of that, the old workaround of running JUnit 5 tests (using `JavaExec` tasks and the `ConsoleLauncher` provided by the JUnit Platform) is no longer necessary. As a result, the new version of the android-junit5 plugin no longer declares `junitPlatformTestXXX` tasks (with `XXX` representing a build variant). In case your build scripts configure these tasks manually by looking up these names, please move to the default task names provided by the Android Gradle Plugin instead.
+Since the release of Gradle 4.6, it's been possible to use the native `Test` tasks in conjunction with the JUnit Platform. Because of that, the old workaround of running JUnit 5 tests (using `JavaExec` tasks and the `ConsoleLauncher` provided by the JUnit Platform) is no longer necessary. As a result, the new version of the android-junit5 plugin no longer declares `junitPlatformTestXXX` tasks (with `XXX` representing a build variant). In case your build scripts configure these tasks manually by looking up these names, please move to the default task names provided by the Android Gradle Plugin instead.
 
 *Before:*
 
