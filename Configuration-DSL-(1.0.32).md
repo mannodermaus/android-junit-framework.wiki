@@ -1,3 +1,5 @@
+> **NOTE:** This guide is archived, as it talks about an outdated version of the plugin, which should no longer be used.
+
 The plugin extends your module's `android.testOptions` with more options, wrapped in a container called `junitPlatform`.
 This is an overview of the available properties you can configure inside this container:
 
