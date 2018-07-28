@@ -12,6 +12,12 @@ buildscript {
 }
 ```
 
+Going forward, releases will follow the JUnit Platform versioning, and include an independent patch version as the fourth component:
+
+|JUnit Platform version|android-junit5 version|
+|---|---|
+|`1.2.0`|`1.2.0.x`|
+
 ### Remove bundled dependencies
 
 Starting with Android Studio 3.1, the JUnit Platform bundled into the IDE has finally reached a stable state. Therefore, there is no need to manually patch outdated artifacts with newer stuff. When upgrading to android-junit5 `1.2.0.0`, you will need to include the dependencies on JUnit Jupiter and Vintage yourself. Furthermore, the deprecated `embedded-runtime` artifact will no longer be distributed.
