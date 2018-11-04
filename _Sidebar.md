@@ -1,8 +1,13 @@
-## Current
+## Groovy DSL
 
 * [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started)
 * [Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL)
 * [Instrumentation Tests and You](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-and-You)
+
+## Kotlin DSL
+
+* [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started-Kotlin)
+* [Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-Kotlin)
 
 ***
 
