@@ -128,7 +128,7 @@ import de.mannodermaus.gradle.plugins.junit5.junitPlatform
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-  id("com.android.library")
+  id("com.android.application")
   id("kotlin-android")
   // 3) Apply Plugin
   id("de.mannodermaus.android-junit5")
