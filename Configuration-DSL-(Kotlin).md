@@ -1,6 +1,6 @@
-When you apply the android-junit 5 plugin to your project, you will get some additional configuration options for your new power. This configuration can be found as a new category on `android.testOptions`, and it's called `junitPlatform`.
-
 > Using Groovy for your build scripts? Check out [this guide](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL) instead.
+
+When you apply the android-junit 5 plugin to your project, you will get some additional configuration options for your new power. This configuration can be found as a new category on `android.testOptions`, and it's called `junitPlatform`.
 
 ```kotlin
 plugins {
