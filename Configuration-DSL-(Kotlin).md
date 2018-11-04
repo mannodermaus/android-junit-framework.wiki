@@ -23,13 +23,15 @@ android {
 You can pass a [Configuration Parameter](https://junit.org/junit5/docs/current/user-guide/#running-tests-config-params) to the JUnit Platform using the `configurationParameter(String, String)` method, or its pluralized companion, `configurationParameters(Map<String, String>)`.
 
 ```kotlin
-android.testOptions {
-  junitPlatform {
-    configurationParameter("junit.jupiter.testinstance.lifecycle.default", "per_class")
-    configurationParameters(mapOf(
-      "some.other.parameter" to "a.value",
-      "another.parameter" to "false"
-    ))
+android {
+  testOptions {
+    junitPlatform {
+      configurationParameter("junit.jupiter.testinstance.lifecycle.default", "per_class")
+      configurationParameters(mapOf(
+        "some.other.parameter" to "a.value",
+        "another.parameter" to "false"
+      ))
+    }
   }
 }
 ```
@@ -41,20 +43,22 @@ Arguably the most common usage of configuring unit tests is related to filtering
 To specify rules for all build variants at once, use the `filters` clause:
 
 ```kotlin
-android.testOptions {
-  junitPlatform {
-    filters {
-      // An example: Include all test classes that either start with "Test", or end with "Test" or "Tests"
-      includePattern("^(Test.*|.+[.$]Test.*|.*Tests?)$")
-      excludePattern("^(|.*Ignored?)$")
+android {
+  testOptions {
+    junitPlatform {
+      filters {
+        // An example: Include all test classes that either start with "Test", or end with "Test" or "Tests"
+        includePattern("^(Test.*|.+[.$]Test.*|.*Tests?)$")
+        excludePattern("^(|.*Ignored?)$")
 
-      // Include all test classes tagged with @Tag("slow"), but exclude those annotated with @Tag("integration")
-      includeTags("slow")
-      excludeTags("integration")
+        // Include all test classes tagged with @Tag("slow"), but exclude those annotated with @Tag("integration")
+        includeTags("slow")
+        excludeTags("integration")
 
-      // Include the "my-framework" TestEngine, but exclude the "other-framework" TestEngine
-      includeEngines("my-framework")
-      excludeEngines("other-framework")
+        // Include the "my-framework" TestEngine, but exclude the "other-framework" TestEngine
+        includeEngines("my-framework")
+        excludeEngines("other-framework")
+      }
     }
   }
 }
