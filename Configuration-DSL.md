@@ -17,8 +17,6 @@ android {
 }
 ```
 
-> Users of Kotlin DSL, you will be delighted to hear that this configuration object is available to you as a `TestOptions` extension, located under `de.mannodermaus.gradle.plugins.junit5.junitPlatform`!
-
 ### Configuration Parameters
 
 You can pass a [Configuration Parameter](https://junit.org/junit5/docs/current/user-guide/#running-tests-config-params) to the JUnit Platform using the `configurationParameter(String, String)` method, or its pluralized companion, `configurationParameters(Map<String, String>)`.
@@ -102,5 +100,3 @@ The different specialization levels take priority over each other. From top to b
 2) Build-type-specific (e.g. "debug")
 3) Flavor-specific (e.g. "flavor1")
 4) Variant-specific (e.g. "flavor1Debug")
-
-> Users of Kotlin DSL can utilize the `filters(String, FiltersExtension.() -> Unit)` method on the plugin's extension object to achieve the same effect! For instance, to apply filters for all `debug` build variants, use `filters("debug") { // ... }`!
