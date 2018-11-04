@@ -6,8 +6,8 @@
 
 ## Kotlin DSL
 
-* [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started-Kotlin)
-* [Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-Kotlin)
+* [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started-(Kotlin))
+* [Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-(Kotlin))
 
 ***
 
