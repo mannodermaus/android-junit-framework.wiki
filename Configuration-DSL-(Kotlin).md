@@ -7,7 +7,6 @@ plugins {
   id("com.android.application")
   id("de.mannodermaus.android-junit5")
 }
-// ...
 
 android {
   testOptions {
