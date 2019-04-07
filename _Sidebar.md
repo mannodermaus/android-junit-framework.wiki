@@ -11,8 +11,8 @@
 ## Instrumentation Tests
 
 * [Setup](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Setup)
-* [Writing an Activity test](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Activity-Test)
-* [Writing a Fragment test](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Fragment-Test)
+* [Writing an Activity test](https://github.com/mannodermaus/android-junit5/wiki/Writing-An-Activity-Test)
+* [Writing a Fragment test](https://github.com/mannodermaus/android-junit5/wiki/Writing-A-Fragment-Test)
 * [Limitations](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Limitations)
 
 ## Archive
