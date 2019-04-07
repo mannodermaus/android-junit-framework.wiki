@@ -63,7 +63,7 @@ targetCompatibility = JavaVersion.VERSION_1_8
 // For Kotlin
 tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).all {
   kotlinOptions {
-    jvmTarget = JavaVersion.VERSION_1_8.toString()
+    jvmTarget = JavaVersion.VERSION_1_8
   }
 }
 ```
@@ -121,7 +121,7 @@ apply plugin: "de.mannodermaus.android-junit5"
 // 4a) Enable Java 8 (for Kotlin)
 tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).all {
   kotlinOptions {
-    jvmTarget = JavaVersion.VERSION_1_8.toString()
+    jvmTarget = JavaVersion.VERSION_1_8
   }
 }
 
@@ -132,7 +132,7 @@ android {
     targetSdkVersion 28
     versionCode 1
     versionName "1.0"
-    testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+    testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
   }
 
   // 4b) Enable Java 8 (for Java)
