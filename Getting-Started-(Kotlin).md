@@ -42,15 +42,15 @@ Finally, add the JUnit 5 dependencies that you need to your module's `build.grad
 ```kotlin
 dependencies {
   // (Required) Writing and executing Unit Tests on the JUnit Platform
-  testImplementation("org.junit.jupiter:junit-jupiter-api:5.3.1")
-  testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.3.1")
+  testImplementation("org.junit.jupiter:junit-jupiter-api:5.4.1")
+  testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.4.1")
 
   // (Optional) If you need "Parameterized Tests"
-  testImplementation("org.junit.jupiter:junit-jupiter-params:5.3.1")
+  testImplementation("org.junit.jupiter:junit-jupiter-params:5.4.1")
 
   // (Optional) If you also have JUnit 4-based tests
   testImplementation("junit:junit:4.12")
-  testImplementation("org.junit.vintage:junit-vintage-engine:5.3.1")
+  testImplementation("org.junit.vintage:junit-vintage-engine:5.4.1")
 }
 ```
 
@@ -72,7 +72,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 tasks.withType(KotlinCompile::class).configureEach {
     kotlinOptions {
-        jvmTarget = "1.8"
+        jvmTarget = JavaVersion.VERSION_1_8.toString()
     }
 }
 ```
@@ -106,10 +106,10 @@ buildscript {
     jcenter()
   }
   dependencies {
-    classpath("com.android.tools.build:gradle:3.3.0-beta02")
-    classpath(kotlin("gradle-plugin", "1.3.0"))
+    classpath("com.android.tools.build:gradle:3.4.0-rc03")
+    classpath(kotlin("gradle-plugin", "1.3.21"))
     // 2) Add Plugin dependency
-    classpath("de.mannodermaus.gradle.plugins:android-junit5:1.3.1.1")
+    classpath("de.mannodermaus.gradle.plugins:android-junit5:1.4.1.0")
   }
 }
 
@@ -137,7 +137,7 @@ plugins {
 // 4a) Enable Java 8 (for Kotlin)
 tasks.withType(KotlinCompile::class).configureEach {
   kotlinOptions {
-    jvmTarget = "1.8"
+    jvmTarget = JavaVersion.VERSION_1_8.toString()
   }
 }
 
@@ -167,8 +167,8 @@ android {
 
 dependencies {
   // 6) Add JUnit 5 dependencies
-  testImplementation("org.junit.jupiter:junit-jupiter-api:5.3.1")
-  testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.3.1")
+  testImplementation("org.junit.jupiter:junit-jupiter-api:5.4.1")
+  testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.4.1")
 }
 ```
 </details>
