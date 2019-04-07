@@ -1,1 +1,1 @@
-Welcome to the android-junit5 wiki!
+Welcome to the android-junit5 wiki! Please check the sidebar to the right to find your topic.
