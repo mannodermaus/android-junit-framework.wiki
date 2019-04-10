@@ -1,3 +1,11 @@
+#### Important Note ⚠️
+JUnit 5 requires an environment built on top of Java 8.
+For Android, this means that devices running Android 8.0/API 26/Oreo are supported,
+and can execute JUnit 5 instrumentation tests just fine - older devices can not.
+Check out [this page](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Limitations) for more info.
+
+## Instrumentation Tests with JUnit 5
+
 Instrumentation tests are executed on an actual Android device, or emulator. In contrast to unit tests, these tests can interact with platform capabilities, as well as classes provided by the Android SDK. To help you write instrumentation tests with JUnit 5, there are a few helper libraries. This guide describes the necessary steps to set this up.
 
 ### 1. Add the libraries
