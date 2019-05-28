@@ -21,11 +21,11 @@ dependencies {
 }
 ```
 
-Note how the JUnit 5 library is split into two parts: There is the `android-test-core`, which is a small library to interact with the `ActivityScenario` API, and which provides the necessary setup to configure an Android project. Furthermore, the `android-test-runner` library is responsible for detecting & executing JUnit 5 tests on supported devices (note the usage of `androidTestRuntimeOnly`, instead of `androidTestImplementation` here).
+Note how the JUnit 5 library is split into two parts: There is the `android-test-core`, which is a small library to interact with the `ActivityScenario` API, providing the necessary setup to configure an Android project. Furthermore, the `android-test-runner` library is responsible for detecting & executing JUnit 5 tests on supported devices (note the usage of `androidTestRuntimeOnly`, instead of `androidTestImplementation` here).
 
 ### 2. Use the AndroidX Test Runner
 
-One of the more obscure and unknown features of Android's test support is the ability to pass custom arguments to the `TestRunner` for instrumentation tests. The runner library takes advantage of this feature, and registers itself as a host for tests. Add the following into your `android.defaultConfig` block:
+One of the more obscure and unknown features of Android's test support is the ability to pass custom arguments to the `TestRunner` for instrumentation tests. The runner library takes advantage of this feature, and registers itself as a host for tests. Add the following to your `android.defaultConfig` block:
 
 ```groovy
 android {
