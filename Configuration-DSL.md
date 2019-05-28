@@ -43,9 +43,13 @@ To specify rules for all build variants at once, use the `filters` clause:
 android.testOptions {
     junitPlatform {
         filters {
-            // An example: Include all test classes that either start with "Test", or end with "Test" or "Tests"
-            includePattern "^(Test.*|.+[.$]Test.*|.*Tests?)$"
-            excludePattern "^(|.*Ignored?)$"
+            // These patterns follow the same format as Gradle's include() API.
+            // For example, include all classes containing "Test" or "Tests" in their name,
+            // and exclude those containing "Ignored".
+            // More info in the Gradle docs: 
+            // https://docs.gradle.org/current/dsl/org.gradle.api.tasks.testing.Test.html#org.gradle.api.tasks.testing.Test:include(java.lang.String%5B%5D)
+            includePattern "**/*Tests?*"
+            excludePattern "**/*Ignored*"
 
             // Include all test classes tagged with @Tag("slow"), but exclude those annotated with @Tag("integration")
             includeTags "slow"
