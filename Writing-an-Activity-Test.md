@@ -18,7 +18,7 @@ class MyActivityTest {
 }
 ```
 
-Instead of being annotated with JUnit 4's `@Rule`, the extension is annotated with `@RegisterExtension`. For tests written in Kotlin, the `@JvmField` is also required, so that the compiler can process the extension properly.
+Instead of being annotated with JUnit 4's `@Rule`, the extension is annotated with `@RegisterExtension`. For tests written in Kotlin, the `@JvmField` is also required, so that the runtime can process the extension properly.
 
 ### Scenario as Parameter
 
