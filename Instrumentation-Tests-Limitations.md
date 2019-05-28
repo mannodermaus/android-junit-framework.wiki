@@ -11,8 +11,8 @@ Here is the same test suite executed on a KitKat phone:
 Additionally, we can observe the following statement inside the device's Logcat output:
 
 ```
-04-07 12:48:19.558 3427-3440/de.mannodermaus.playground I/TestRunner: run started: 5 tests
-04-07 12:48:19.568 3427-3440/de.mannodermaus.playground W/AndroidJUnit5: JUnit 5 is not supported on this device. All Jupiter tests will be disabled.
+04-07 12:48:19.558 3427-3440/de.mannodermaus.sample I/TestRunner: run started: 5 tests
+04-07 12:48:19.568 3427-3440/de.mannodermaus.sample W/AndroidJUnit5: JUnit 5 is not supported on this device. All Jupiter tests will be disabled.
 ```
 
 You can see that the old phone disables all execution of JUnit 5 tests. You don't need to include any conditional logic to detect the current Android OS version yourself - the instrumentation test libraries do all of this for you. However, be mindful that only new devices will be able to handle the new test paradigm if your `minSdkVersion` is less than 26.
