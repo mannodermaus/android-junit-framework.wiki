@@ -22,7 +22,7 @@ Instead of being annotated with JUnit 4's `@Rule`, the extension is annotated wi
 
 ### Scenario as Parameter
 
-When you use the `ActivityScenarioExtension`, you can also take advantage of JUnit 5's "parameter resolving" feature. A scenario can be passed into a test method directly, saving you one line of code inside each test:
+When you use the `ActivityScenarioExtension`, you can also take advantage of JUnit 5's "parameter resolution" feature. A scenario can be passed to a test method directly as a parameter, saving you one line of code inside each test:
 
 ```kotlin
 class MyActivityTest {
