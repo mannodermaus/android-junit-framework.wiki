@@ -1,3 +1,7 @@
+> ## ⚠️ This guide is not up-to-date.
+> If you are still using version 1.0.32 of the plugin and need to upgrade to the latest version, the guide below may not provide all the most up-to-date details, as it was written for a version which is now also outdated. It's suggested to follow this guide first to update to version 1.2.0.0, then review the [Configuration Parameters](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL) page for further manual changes in order to upgrade to the latest version.
+
+
 Some time has passed between the last proper release of this plugin, version `1.0.32`, and the latest iteration, `1.2.0.0`. In the meantime, a lot has charged under the hood. This guide gives some pointers on how to upgrade your integration of JUnit 5 to be compliant with the new version.
 
 ### Update versions
