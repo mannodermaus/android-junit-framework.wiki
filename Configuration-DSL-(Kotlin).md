@@ -109,3 +109,20 @@ The different specialization levels take priority over each other. From top to b
 2) Build-type-specific (e.g. "debug")
 3) Flavor-specific (e.g. "flavor1")
 4) Variant-specific (e.g. "flavor1Debug")
+
+### Instrumentation Tests
+
+If you use JUnit 5 to write instrumentation tests running on-device, the Gradle Plugin provides a couple of safeguards to assist you with the integration. Specifically, it will alert you about some inconsistencies in the integration process as outlined [on this Wiki page](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Setup).
+
+```kotlin
+android {
+    testOptions {
+        junitPlatform {
+            instrumentationTests {
+                // Whether or not to validate configuration of instrumentation tests in this build
+                integrityCheckEnabled = true
+            }
+        }
+    }
+}
+```
