@@ -70,3 +70,32 @@ android {
 ### 5. Sync
 
 Sync your Gradle project, and the dependencies will be available in your `androidTest` source set!
+
+## Troubleshooting
+
+The plugin will assist you with the installation of instrumentation tests into your project, by raising an error during Gradle Sync when it detects that something is wwrong about the project's configuration.
+
+If you have added the `testInstrumentationRunnerArgument` to your build (Step 2 in the list above), but the dependency cannot be found in the `androidTestRuntimeOnly` configuration (Step 1 in the list above), or the other way around, you are presented with one of the following errors:
+
+```
+Gradle sync failed: Incomplete configuration for JUnit 5 instrumentation tests: Add the android-test-runner library to the androidTestRuntimeOnly configuration's dependencies.
+Find more information at: https://bit.ly/junit5-instrumentation-tests
+```
+
+In this case, please review your build file and the instructions, and try again.
+
+### Disabling the automatic check
+
+In case you _need_ to deviate from the usual set-up for instrumentation tests, you can tell the Gradle plugin to stop raising errors. To achieve this, use the `integrityCheckEnabled` DSL in the plugin's configuration block, as shown below. This functionality is reserved for advanced users who may utilize a custom dependency structure, where the `android-test-runner` dependency isn't applied directly in the build script, for example.
+
+```groovy
+android {
+    testOptions {
+        junitPlatform {
+            // Don't raise errors about incorrect configuration
+            // of JUnit 5 instrumentation tests
+            instrumentationTests.integrityCheckEnabled = false
+        }
+    }
+}
+```
