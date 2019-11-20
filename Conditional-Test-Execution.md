@@ -27,7 +27,7 @@ void testForAllButGoogleDevices() {
 If one of these annotations causes a test to be skipped, you can find the following line in the Logcat output:
 
 ```
-W/AndroidJUnit5: testForSamsungDevicesOnly is ignored. Disabled on Manufacturer: Samsung
+W/AndroidJUnit5: testForSamsungDevicesOnly is ignored. Disabled on Manufacturer: OnePlus
 ```
 
 #### `@EnabledOnSdkVersion`/`@DisabledOnSdkVersion`
