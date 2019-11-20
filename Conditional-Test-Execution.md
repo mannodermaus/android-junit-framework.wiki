@@ -54,6 +54,34 @@ If one of these annotations causes a test to be skipped, you can find the follow
 W/AndroidJUnit5: testRunningOnPieAndAbove is ignored. Disabled on API 27
 ```
 
+#### `@EnabledIfBuildConfigValue`/`@DisabledIfBuildConfigValue`
+
+Skip or drive execution based on specific `BuildConfig` fields. When defining certain features through flags locate in the build config, or testing flavor-specific logic, these annotations may come in handy. It's important to note that while `BuildConfig` fields can be of arbitrary type, these annotations will convert them into strings before matching against a regular expression.
+
+```kotlin
+// This test will be executed if the field "MY_KEY" contains four characters, e.g. when specifying:
+// android.defaultConfig.buildConfigField("String", "MY_KEY", "\"ABCD\"")
+@EnabledIfBuildConfigValue(named = "MY_KEY", matches = "\\w{4}")
+@Test
+void testRunningWhenMyKeyHasFourCharacters() {
+}
+
+// This test will be skipped if the field "MY_INT", converted to string, equals "100", e.g. when specifying:
+// android.defaultConfig.buildConfigField("int", "MY_INT", 100")
+@DisabledIfBuildConfigValue(named = "MY_INT", matches = "100")
+@Test
+void testSkippingWhenMyIntIsOneHundred() {
+}
+```
+
+If one of these annotations causes a test to be skipped, you can find one of the following lines in the Logcat output:
+
+```
+testRunningWhenMyKeyHasFourCharacters is ignored. BuildConfig key [MY_KEY] with value [13370815] does not match regular expression [\\w{4}]
+testSkippingWhenMyIntIsOneHundred is ignored. BuildConfig key [MY_VALUE] with value [100] matches regular expression [\\w{4}]
+testSomethingEntirelyDifferent is ignored. BuildConfig key [NON_EXISTENT_KEY] does not exist
+```
+
 ### Considerations for JVM-based annotations
 
 The JUnit Jupiter API comes with its own set of annotations for conditional test execution. In the daily workflow of an Android developer, some of these yield more benefit than others. This section describes some considerations for using them efficiently.
