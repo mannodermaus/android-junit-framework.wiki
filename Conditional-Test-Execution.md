@@ -1,4 +1,4 @@
-One of the most exciting features of JUnit 5 is the functionality provided by its **Conditional Test Execution** annotations. At runtime, JUnit Jupiter evaluates external properties in order to make a decision about whether or not to run an annotated test method. This allows developers to write specific tests that only run on certain Java versions or operating systems, or depend on certain environment variables or system properties, for example. This guide introduces those annotations.
+One of the most exciting features of JUnit 5 is the functionality provided by its **Conditional Test Execution** annotations. At runtime, JUnit Jupiter evaluates external properties in order to make a decision about whether or not an annotated test method should be executed. This allows developers to write specific tests that only run on certain Java versions or operating systems, or depend on certain environment variables or system properties, for example. This guide introduces those annotations.
 
 ### Android-specific annotations
 
