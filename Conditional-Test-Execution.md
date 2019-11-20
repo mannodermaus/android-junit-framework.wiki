@@ -56,7 +56,7 @@ W/AndroidJUnit5: testRunningOnPieAndAbove is ignored. Disabled on API 27
 
 #### `@EnabledIfBuildConfigValue`/`@DisabledIfBuildConfigValue`
 
-Skip or drive execution based on specific `BuildConfig` fields. When defining certain features through flags locate in the build config, or testing flavor-specific logic, these annotations may come in handy. It's important to note that while `BuildConfig` fields can be of arbitrary type, these annotations will convert them into strings before matching against a regular expression.
+Skip or drive execution based on specific `BuildConfig` fields. When defining certain features through flags located in the build config, or testing flavor-specific logic, these annotations may come in handy. It's important to note that while `BuildConfig` fields can be of arbitrary type, these annotations will convert them into strings before matching against a regular expression.
 
 ```kotlin
 // This test will be executed if the field "MY_KEY" contains four characters, e.g. when specifying:
