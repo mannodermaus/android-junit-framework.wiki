@@ -67,7 +67,7 @@ void testRunningWhenMyKeyHasFourCharacters() {
 }
 
 // This test will be skipped if the field "MY_INT", converted to string, equals "100", e.g. when specifying:
-// android.defaultConfig.buildConfigField("int", "MY_INT", 100")
+// android.defaultConfig.buildConfigField("int", "MY_INT", "100")
 @DisabledIfBuildConfigValue(named = "MY_INT", matches = "100")
 @Test
 void testSkippingWhenMyIntIsOneHundred() {
