@@ -1,5 +1,3 @@
-> Using Kotlin for your build scripts? Check out [this guide](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-(Kotlin)) instead.
-
 After applying the android-junit5 plugin to your project, you will get some additional configuration options for your new power in the form of the `junitPlatform` block.
 
 ```kotlin
