@@ -2,9 +2,9 @@ The [Android Test Orchestrator](https://developer.android.com/training/testing/j
 
 The JUnit 5 instrumentation test libraries are compatible with the Orchestrator, although it currently requires a little bit of additional setup to get working. Namely, your JUnit 5 instrumentation test classes must be annotated with JUnit's `@UseTechnicalNames` annotation. You can get access to this annotation from the following dependency; add it to your build script and sync your project:
 
-```groovy
+```kotlin
 dependencies {
-  androidTestImplementation "org.junit.platform:junit-platform-suite-api:1.4.2"
+    androidTestImplementation("org.junit.platform:junit-platform-suite-api:1.7.2")
 }
 ```
 
@@ -13,10 +13,10 @@ Next, annotate your test class with `@UseTechnicalNames`:
 ```kotlin
 @UseTechnicalNames
 class MyActivityTest {
-  @JvmField
-  @RegisterExtension
-  val extension = ActivityScenarioExtension.launch<MyActivity>()
+    @JvmField
+    @RegisterExtension
+    val extension = ActivityScenarioExtension.launch<MyActivity>()
 
-  // ...
+    // ...
 }
 ```
