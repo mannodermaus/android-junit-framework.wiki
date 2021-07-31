@@ -1,7 +1,5 @@
 This is a small guide designed to get you started with JUnit 5 integration in your Android project. For more detailed instructions and information on selected topics, please check the sidebar.
 
-> Using Kotlin for your build scripts? Check out [this guide](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started-(Kotlin)) instead.
-
 ### Step 0: Check requirements
 
 Using this plugin comes with a few requirements. Before you start, make sure to update your environment:
