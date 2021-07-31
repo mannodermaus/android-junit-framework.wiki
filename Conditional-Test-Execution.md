@@ -2,7 +2,7 @@ One of the most exciting features of JUnit 5 is the functionality provided by it
 
 ### Android-specific annotations
 
-Starting with version `1.2.0`, the `android-test-core` library includes a couple of annotations that drive conditional test execution in scenarios tailored towards Android developers. The following sections introduce these annotations and their effect on the execution of instrumentation tests.
+Since version `1.2.0`, the `android-test-core` library includes a couple of annotations that drive conditional test execution in scenarios tailored towards Android developers. The following sections introduce these annotations and their effect on the execution of instrumentation tests.
 
 #### `@EnabledOnManufacturer`/`@DisabledOnManufacturer`
 
@@ -13,14 +13,14 @@ Skip or drive execution for manufacturer-specific test cases. This helps with te
 // and "Samsung" only if ignoreCase == false
 @EnabledOnManufacturer(value = "Samsung", ignoreCase = true)
 @Test
-void testForSamsungDevicesOnly() {
+fun testForSamsungDevicesOnly() {
 }
 
 // Matches e.g. "Google", "GOOGLE", "gOoGlE" if ignoreCase == true (default),
 // and "Google" only if ignoreCase == false
 @DisabledOnManufacturer(value = "Google", ignoreCase = true)
 @Test
-void testForAllButGoogleDevices() {
+fun testForAllButGoogleDevices() {
 }
 ```
 
@@ -38,13 +38,13 @@ Skip or drive execution on specific API levels. This helps with testing apparent
 // There is also an "until" parameter, indicating the highest API level where the test should be enabled
 @EnabledOnSdkVersion(from = 28)
 @Test
-void testRunningOnPieAndAbove() {
+fun testRunningOnPieAndAbove() {
 }
 
 // There is also a "from" parameter, indicating the lowest API level where the test should be disabled
 @DisabledOnSdkVersion(until = 28)
 @Test
-void testNeverRunningOnPieAndBelow() {
+fun testNeverRunningOnPieAndBelow() {
 }
 ```
 
@@ -63,14 +63,14 @@ Skip or drive execution based on specific `BuildConfig` fields. When defining ce
 // android.defaultConfig.buildConfigField("String", "MY_KEY", "\"ABCD\"")
 @EnabledIfBuildConfigValue(named = "MY_KEY", matches = "\\w{4}")
 @Test
-void testRunningWhenMyKeyHasFourCharacters() {
+fun testRunningWhenMyKeyHasFourCharacters() {
 }
 
 // This test will be skipped if the field "MY_INT", converted to string, equals "100", e.g. when specifying:
 // android.defaultConfig.buildConfigField("int", "MY_INT", "100")
 @DisabledIfBuildConfigValue(named = "MY_INT", matches = "100")
 @Test
-void testSkippingWhenMyIntIsOneHundred() {
+fun testSkippingWhenMyIntIsOneHundred() {
 }
 ```
 
@@ -100,14 +100,14 @@ It isn't possible out of the box to provide environment variables to the Android
 
 ```kotlin
 android {
-  defaultConfig {
-    // Right below where you specify the Test Runner & JUnit 5 itself...
-    testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    testInstrumentationRunnerArgument("runnerBuilder", "de.mannodermaus.junit5.AndroidJUnit5Builder")
+    defaultConfig {
+        // Right below where you specify the Test Runner & JUnit 5 itself...
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunnerArgument("runnerBuilder", "de.mannodermaus.junit5.AndroidJUnit5Builder")
 
-    // ...you can provide this argument, too!
-    testInstrumentationRunnerArgument("environmentVariables", "KEY1=value1,KEY2=value2")
-  }
+        // ...you can provide this argument, too!
+        testInstrumentationRunnerArgument("environmentVariables", "KEY1=value1,KEY2=value2")
+    }
 }
 ```
 
@@ -119,13 +119,13 @@ Using the above setup, the following behavior works as described in the comments
 @EnabledIfEnvironmentVariable(named = "KEY1", matches = "value1")
 @Test
 fun testSomething() {
-  // This will be executed, because the variable exists with a matching value
+    // This will be executed, because the variable exists with a matching value
 }
 
 @DisabledIfEnvironmentVariable(named = "KEY2", matches = "value2")
 @Test
 fun skipSomething() {
-  // This will not be executed, because the variable exists with a matching value
+    // This will not be executed, because the variable exists with a matching value
 }
 ```
 
@@ -135,14 +135,14 @@ Support for JUnit 5's system-property-based annotations is possible in a similar
 
 ```kotlin
 android {
-  defaultConfig {
-    // Right below where you specify the Test Runner & JUnit 5 itself...
-    testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    testInstrumentationRunnerArgument("runnerBuilder", "de.mannodermaus.junit5.AndroidJUnit5Builder")
+    defaultConfig {
+        // Right below where you specify the Test Runner & JUnit 5 itself...
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunnerArgument("runnerBuilder", "de.mannodermaus.junit5.AndroidJUnit5Builder")
 
-    // ...you can provide this argument, too!
-    testInstrumentationRunnerArgument("systemProperties", "KEY1=value1,KEY2=value2")
-  }
+        // ...you can provide this argument, too!
+        testInstrumentationRunnerArgument("systemProperties", "KEY1=value1,KEY2=value2")
+    }
 }
 ```
 
@@ -154,16 +154,12 @@ Using the above setup, the following behavior works as described in the comments
 @EnabledIfSystemProperty(named = "KEY1", matches = "value1")
 @Test
 fun testSomething() {
-  // This will be executed, because the property exists with a matching value
+    // This will be executed, because the property exists with a matching value
 }
 
 @DisabledIfSystemProperty(named = "KEY2", matches = "value2")
 @Test
 fun skipSomething() {
-  // This will not be executed, because the variable exists with a matching value
+    // This will not be executed, because the variable exists with a matching value
 }
 ```
-
-#### `@EnabledIf`/`@DisabledIf` ❌
-
-The deprecated annotation pair `@EnabledIf` and `@DisabledIf` evaluate the execution of a test based on a JavaScript code snippet. Do not use these for instrumentation tests, as the chance of these conditions working properly in an Android environment is low.
