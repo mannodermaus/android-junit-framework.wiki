@@ -12,8 +12,3 @@
 * [Android Test Orchestrator](https://github.com/mannodermaus/android-junit5/wiki/Using-Android-Test-Orchestrator)
 * [Limitations](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Limitations)
 
-## Archive
-
-* [Android Studio 3.0 Workarounds (1.0.32)](https://github.com/mannodermaus/android-junit5/wiki/Android-Studio-Workarounds-(1.0.32))
-* [Configuration DSL (1.0.32)](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL-(1.0.32))
-* [Migrating from 1.0.x](https://github.com/mannodermaus/android-junit5/wiki/Migrating-from-1.0.x)
