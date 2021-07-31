@@ -1,7 +1,7 @@
 ## Setup
 
 * [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started)
-* [Configuration DSL](https://github.com/mannodermaus/android-junit5/wiki/Configuration-DSL)
+* [Configuration](https://github.com/mannodermaus/android-junit5/wiki/Configuration)
 
 ## Instrumentation Tests
 
