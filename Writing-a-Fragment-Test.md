@@ -2,10 +2,10 @@ Testing a `Fragment` with JUnit 5 works exactly like it does with JUnit 4: throu
 
 ```kotlin
 class MyFragmentTest {
-  @Test
-  fun myTest() {
-    val scenario = FragmentScenario.launch<MyFragment>()
-    // Do something with the scenario here...
-  }
+    @Test
+    fun myTest() {
+        val scenario = FragmentScenario.launch<MyFragment>()
+        // Do something with the scenario here...
+    }
 }
 ```
