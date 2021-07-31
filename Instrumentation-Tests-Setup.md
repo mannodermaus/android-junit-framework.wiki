@@ -67,7 +67,8 @@ The plugin will assist you with the installation of instrumentation tests into y
 If you have added the `testInstrumentationRunnerArgument` to your build (Step 2 in the list above), but the dependency cannot be found in the `androidTestRuntimeOnly` configuration (Step 1 in the list above), or the other way around, you are presented with one of the following errors:
 
 ```
-Gradle sync failed: Incomplete configuration for JUnit 5 instrumentation tests: Add the android-test-runner library to the androidTestRuntimeOnly configuration's dependencies.
+Gradle sync failed: Incomplete configuration for JUnit 5 instrumentation tests:
+Add the android-test-runner library to the androidTestRuntimeOnly configuration's dependencies.
 Find more information at: https://bit.ly/junit5-instrumentation-tests
 ```
 
