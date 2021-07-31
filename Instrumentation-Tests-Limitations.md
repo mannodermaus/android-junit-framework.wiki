@@ -2,11 +2,11 @@ JUnit 5 requires an environment built on top of Java 8. For Android, this means 
 
 When running a test suite wth JUnit 5 tests on a phone running Oreo, the test report may look like this:
 
-![Test Report on Oreo device](https://github.com/mannodermaus/android-junit5/blob/master/.images/wiki/instrumentation-enabled.png?raw=true)
+![Test Report on Oreo device](https://github.com/mannodermaus/android-junit5/blob/main/.images/wiki/instrumentation-enabled.png?raw=true)
 
 Here is the same test suite executed on a KitKat phone:
 
-![Test Report on KitKat device](https://github.com/mannodermaus/android-junit5/blob/master/.images/wiki/instrumentation-disabled.png?raw=true)
+![Test Report on KitKat device](https://github.com/mannodermaus/android-junit5/blob/main/.images/wiki/instrumentation-disabled.png?raw=true)
 
 Additionally, we can observe the following statement inside the device's Logcat output:
 
