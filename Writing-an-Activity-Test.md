@@ -6,15 +6,15 @@ Here is a minimal example:
 
 ```kotlin
 class MyActivityTest {
-  @JvmField
-  @RegisterExtension
-  val scenarioExtension = ActivityScenarioExtension.launch<MyActivity>()
+    @JvmField
+    @RegisterExtension
+    val scenarioExtension = ActivityScenarioExtension.launch<MyActivity>()
 
-  @Test
-  fun myTest() {
-    val scenario = scenarioExtension.scenario
-    // Do something with the scenario here...
-  }
+    @Test
+    fun myTest() {
+        val scenario = scenarioExtension.scenario
+        // Do something with the scenario here...
+    }
 }
 ```
 
@@ -26,14 +26,14 @@ When you use the `ActivityScenarioExtension`, you can also take advantage of JUn
 
 ```kotlin
 class MyActivityTest {
-  @JvmField
-  @RegisterExtension
-  val scenarioExtension = ActivityScenarioExtension.launch<MyActivity>()
+    @JvmField
+    @RegisterExtension
+    val scenarioExtension = ActivityScenarioExtension.launch<MyActivity>()
 
-  @Test
-  fun myTest(scenario: ActivityScenario<MyActivity>) {
-    // Do something with the scenario here...
-  }
+    @Test
+    fun myTest(scenario: ActivityScenario<MyActivity>) {
+        // Do something with the scenario here...
+    }
 }
 ```
 
