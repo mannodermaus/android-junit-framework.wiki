@@ -2,6 +2,7 @@
 
 * [Getting Started](https://github.com/mannodermaus/android-junit5/wiki/Getting-Started)
 * [Configuration](https://github.com/mannodermaus/android-junit5/wiki/Configuration)
+* [Which version can I use?](https://github.com/mannodermaus/android-junit5/wiki/Which-version-can-I-use%3F)
 
 ## Instrumentation Tests
 
