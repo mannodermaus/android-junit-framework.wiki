@@ -3,6 +3,7 @@ The project's `README.md` lists the relevant compatibility information for the l
 |Android Gradle Plugin|Android JUnit 5|
 |---|---|
 |4.0 and newer|`1.8.0.0`|
-|3.2 - 3.6|`1.7.1.1`|
+|3.5 - 3.6|`1.7.1.1`|
+|3.2 - 3.4|`1.5.2.0`|
 |3.0 - 3.1|`1.0.33`|
 |Older than 3.0|Please consider upgrading your stack|
