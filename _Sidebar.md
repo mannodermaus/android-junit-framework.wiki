@@ -9,6 +9,7 @@
 * [Setup](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Setup)
 * [Writing an Activity test](https://github.com/mannodermaus/android-junit5/wiki/Writing-An-Activity-Test)
 * [Writing a Fragment test](https://github.com/mannodermaus/android-junit5/wiki/Writing-A-Fragment-Test)
+* [Testing Jetpack Compose](https://github.com/mannodermaus/android-junit5/wiki/Testing-Jetpack-Compose)
 * [Conditional Test Execution](https://github.com/mannodermaus/android-junit5/wiki/Conditional-Test-Execution)
 * [Android Test Orchestrator](https://github.com/mannodermaus/android-junit5/wiki/Using-Android-Test-Orchestrator)
 * [Limitations](https://github.com/mannodermaus/android-junit5/wiki/Instrumentation-Tests-Limitations)
