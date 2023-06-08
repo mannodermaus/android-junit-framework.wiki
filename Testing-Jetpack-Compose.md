@@ -1,0 +1,1 @@
+Here be dragons. Until they have been slain, check [this issue](https://github.com/mannodermaus/android-junit5/issues/234#issuecomment-1551463208) for info on usage of Jetpack Compose tests with JUnit 5.
